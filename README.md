@@ -1,4 +1,4 @@
-# LIBERO-PRO Verification
+# The humanoid operating System by Aarav-111 highest scored results in LIBERO-PRO - NOW EXTERNALLY VERIFIED!
 
 
 ## **93.80%**
