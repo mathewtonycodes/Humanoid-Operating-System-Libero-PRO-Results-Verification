@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">LIBERO-PRO results verification</title>
+<desc id="desc">K9D-v2 reported 93.80 percent. Published records passed 17 of 17 checks.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10172d"/><stop offset=".58" stop-color="#20234d"/><stop offset="1" stop-color="#153b50"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#9b8cff"/><stop offset="1" stop-color="#54e2d1"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a8c8ff" stroke-opacity=".1"/></pattern>
+</defs>
+<rect width="1200" height="360" rx="20" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="20" fill="url(#grid)"/>
+<path d="M0 326H1200" stroke="#90a8ed" stroke-opacity=".25"/>
+<g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".8">
+ <path d="M944 48l140 76v139l-140 75-140-75V124z M804 124l140 79 140-79 M944 203v135"/>
+ <path d="M839 105l140 78v136 M874 86l140 78v135 M909 67l140 78v135 M839 283V144l140-77 M874 302V164l140-77 M909 321V184l140-78"/>
+ <path d="M804 170l140 79 140-79 M804 216l140 79 140-79" opacity=".65"/>
+</g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <text x="54" y="55" fill="#8ee9db" font-size="16" font-weight="700" letter-spacing="3">BENCHMARK RECORDS AUDIT</text>
+ <text x="52" y="115" fill="#fff" font-size="47" font-weight="750">LIBERO-PRO</text>
+ <text x="47" y="232" fill="url(#accent)" font-size="110" font-weight="800" letter-spacing="-5">93.80%</text>
+ <text x="55" y="276" fill="#dae3ff" font-size="23">K9D-v2 · 9,380 / 10,000 episodes</text>
+ <text x="55" y="345" fill="#aebfe8" font-size="14" font-weight="600" letter-spacing="1.2">EXTERNALLY VERIFIED RECORDS  /  17 OF 17 CHECKS PASSED</text>
+</g>
+</svg>

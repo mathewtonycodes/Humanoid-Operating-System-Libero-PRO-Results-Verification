@@ -1,0 +1,25 @@
+K9D-v2 folder: <temporary reconstructed records>
+
+[PASS] episodes in the evaluation log: 10000 rows, 0 duplicates
+[PASS] cells and tasks: 20 cells, 200 tasks, setups 0-49 each
+[PASS] episode k uses official setup k
+[PASS] no repaired task in the headline
+[PASS] headline score: 9380/10000, mean of 20 cells 93.80%
+[PASS] scores without the zero-score tasks: 5 zero tasks; 95.23% without 3, 96.21% without 5
+[PASS] every count line of SCORE.txt: 229 lines checked
+[PASS] per-task logs match the evaluation log: 10000 lines, 0 differ
+[PASS] code hashes identical at start and end: 64 files
+       other manifest fields that differ start vs end: created, note, platform
+[PASS] frozen code zip matches code/SHA256SUMS.txt
+[PASS] every code file in the zip matches the manifest: 64 files
+[PASS] plans_official.json matches the seal: 256b9763e3e5 (and the manifest)
+[PASS] plans_official.samples.json matches the seal: d9f616afd7f0
+[PASS] plans_official_repaired.json matches the seal: daa9d7f1be2d
+[PASS] plans_official_repaired.samples.json matches the seal: 012ac7f51da7
+[PASS] first-frame list matches the manifest: 800 files, tree hash dd58b8e7ef82
+[PASS] planner calls numbered once each: 69 calls, $0.6098, models ['gpt-6-luna']
+[INFO] process restarts in run_log.txt: 94 in 22 tasks
+[INFO] episodes that began a restarted process: 99, 94 succeeded (94.9%); other episodes of the same 28 tasks: 94.6%
+[INFO] episodes counted as failures after their process died twice: libero_10_env-4 setup 13
+
+17 of 17 checks passed. All good.
