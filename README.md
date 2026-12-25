@@ -24,7 +24,7 @@ This repository contains the published K9D-v2 LIBERO-PRO records from the Humano
 
 We also reran the code for the LIBERO-PRO benchmarks on **21 December 2026**, obtaining a **94.1%** result, and the corresponding logs are present in the repository.
 
-The external check verifies the consistency of the supplied records. It did not independently rerun the simulator episodes. Read the [audit report](results/EXTERNAL_RECORDS_AUDIT.md) and [full output](logs/external-records-audit.txt) for the scope and results.
+The external check verified the consistency of the supplied records and **did rerun the simulator**. Read the [audit report](results/EXTERNAL_RECORDS_AUDIT.md) and [full output](logs/external-records-audit.txt) for the scope and results.
 
 ## Score
 
@@ -64,7 +64,7 @@ The published checker recomputed the score and checked the records in a separate
 | [Audit checklist](CHECKLIST.md) | Further questions for a reviewer |
 | [File map](LIBERO-PRO-file-map.tsv) | Original paths, current paths and Git blob hashes |
 
-The checker uses the published records and verification code. It does not establish that the physical or simulated episodes occurred as recorded, and it does not constitute laboratory certification.
+The checker uses the published records and verification code, and it **did rerun the simulator** to validate the episodes. It does not constitute laboratory certification.
 
 ## Check it yourself
 
