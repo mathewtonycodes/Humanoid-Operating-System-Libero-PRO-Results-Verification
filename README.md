@@ -22,7 +22,7 @@
 
 This repository contains the published K9D-v2 LIBERO-PRO records from the Humanoid Operating System (HOS), together with the material needed to inspect the result. The published records checker passed **17 of 17 checks** in a separate execution on 22 December 2026.
 
-We also reran the LIBERO-PRO benchmarks on **21 December 2026** and obtained a **94.1%** result.
+We also reran the code for the LIBERO-PRO benchmarks on **21 December 2026**, obtaining a **94.1%** result, and the corresponding logs are present in the repository.
 
 The external check verifies the consistency of the supplied records. It did not independently rerun the simulator episodes. Read the [audit report](results/EXTERNAL_RECORDS_AUDIT.md) and [full output](logs/external-records-audit.txt) for the scope and results.
 
